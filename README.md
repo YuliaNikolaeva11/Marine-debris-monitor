@@ -6,7 +6,7 @@
 Учебный проект в рамках направления **«Мониторинг экосистемы через IT-решения»**: исследование и применение предобученной модели компьютерного зрения **YOLOv12** для автоматического обнаружения плавающего мусора на снимках водной поверхности и формирования управленческих решений.
 
 ## Протестировать проект
-[![Open In Colab](https://google.com)](https://google.com)
+[https://colab.research.google.com/drive/1QR-ComKcce5OZwTUVuXRWFB3Qw-VS6UW?usp=sharing](https://colab.research.google.com/drive/1QR-ComKcce5OZwTUVuXRWFB3Qw-VS6UW)
 
 Запустить ноутбук с интерактивным веб-интерфейсом **Gradio** можно напрямую в **Google Colab** (требуется указать бесплатный API-ключ Roboflow в разделе «Секреты» под именем `ROBOFLOW_API_KEY`).
 
@@ -38,14 +38,14 @@
 ## Модель
 
 * **Архитектура:** **YOLOv12** (`yolov12n`), обученная на 10 975 изображениях морского мусора по 5 категориям (`plastic bottle`, `plastic`, `foam`, `can`, `unknow`).
-* **Страница модели на Roboflow Universe:** https://roboflow.com
+* **Страница модели на Roboflow Universe:** [https://roboflow.com](https://universe.roboflow.com/marinedebris-kv0h8/marine-debris-yolo-shuft)
 * **Паспортные метрики на валидации:** `mAP@50 = 58.6%`, `Precision = 59.9%`, `Recall = 54.6%`.
 * **Обоснование выбора:** архитектуры семейства YOLO обеспечивают высокую скорость инференса (~0.07 с на кадр) и устойчиво распознают мелкие объекты на неоднородном фоне водной ряби и бликов.
 
 ## Данные
 
 * **Датасет:** `marine-debris-images-dataset` (Kaggle)
-* **Ссылка:** https://kaggle.com
+* **Ссылка:** [https://www.kaggle.com/datasets/zienabesam/marine-debris-images-dataset](https://www.kaggle.com/datasets/zienabesam/marine-debris-images-dataset)
 * **Состав и характеристики:**
   * 1150 изображений водной поверхности со стандартизированным разрешением `4032 x 3024` пикселей;
   * Контрольная тестовая выборка для оценки качества и EDA: 60 снимков.
@@ -83,7 +83,7 @@ Marine-debris-monitor/
 
 1. Клонируйте репозиторий и перейдите в папку проекта:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/YuliaNikolaeva11/Marine-debris-monitor
    cd Marine-debris-monitor
    ```
 
